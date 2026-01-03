@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # React + Vite
 
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
@@ -14,3 +15,7 @@ The React Compiler is not enabled on this template because of its impact on dev 
 ## Expanding the ESLint configuration
 
 If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+=======
+# Feedback-System
+A React-based Feedback System where users submit ratings and details through a form. The app validates inputs, saves multiple feedback entries using browser LocalStorage, and displays all submitted feedbacks in a clean and user-friendly interface.
+>>>>>>> 8a29fb084e0cc2dd7bc979fc2c632bb96998fd92
